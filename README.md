@@ -1,4 +1,10 @@
+## CSC 262 Artificial Intelligence Lab Mid
+**Student:** Radhiyeh Nasir | **Instructor:** Tooba Tehreem
+**COMSATS University Islamabad, Wah Campus**
 # Secure LLM Gateway — CSC 262 Lab Mid
+
+## Demo Video
+Watch the system demo here: https://youtu.be/nGgfeNPaWxA
 
 A FastAPI-based security gateway that protects an LLM (Google Gemini) from
 prompt injection, jailbreak, and PII leakage.
